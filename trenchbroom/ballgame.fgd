@@ -63,85 +63,42 @@
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/spawnpoint-big.gltf")
-= vertical_bound_point : "vertical_bound_point"
+= _vertical_bound_point : "vertical_bound_point"
 [
 ]
 
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/spawnpoint-big.gltf")
-= moon : "moon"
-[
-    angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
-]
-
-@PointClass base() size(-8 -8 -8, 8 8 8)
-model("build/objtypes/spawnpoint-big.gltf")
-= moonend : "moonend"
+= _moon : "moon"
 [
     angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
 ]
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/spawnpoint-big.gltf")
-= warp : "warp"
+= _moonend : "moonend"
 [
     angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
 ]
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/spawnpoint-big.gltf")
-= player_start : "player start"
+= _warp : "warp"
 [
     angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
 ]
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/spawnpoint-big.gltf")
-= spawn_pipe : "spawn_pipe"
-[
-    angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
-]
-
-
-@PointClass base() size(-8 -8 -8, 8 8 8)
-model("build/objtypes/spawnpoint-big.gltf")
-= tube_exit : "tube exit"
+= _player_start : "player start"
 [
     angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
 ]
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/spawnpoint-big.gltf")
-= spikes : "spikes"
-[
-    angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
-]
-
-@PointClass base() size(-8 -8 -8, 8 8 8)
-model("build/objtypes/spawnpoint-big.gltf")
-= crusher : "crusher"
-[
-    angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
-]
-
-@PointClass base() size(-8 -8 -8, 8 8 8)
-model("build/objtypes/spawnpoint-big.gltf")
-= spinner : "spinner"
-[
-    angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
-]
-
-@PointClass base() size(-8 -8 -8, 8 8 8)
-model("build/objtypes/spawnpoint-big.gltf")
-= autodoor : "autodoor"
-[
-    angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
-]
-
-@PointClass base() size(-8 -8 -8, 8 8 8)
-model("build/objtypes/spawnpoint-big.gltf")
-= dropper : "dropper"
+= _spawn_pipe : "spawn_pipe"
 [
     angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
 ]
@@ -149,13 +106,56 @@ model("build/objtypes/spawnpoint-big.gltf")
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/spawnpoint-big.gltf")
-= teleport_exit : "teleport exit"
+= _tube_exit : "tube exit"
+[
+    angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
+]
+
+@PointClass base() size(-8 -8 -8, 8 8 8)
+model("build/objtypes/spawnpoint-big.gltf")
+= _spikes : "spikes"
+[
+    angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
+]
+
+@PointClass base() size(-8 -8 -8, 8 8 8)
+model("build/objtypes/spawnpoint-big.gltf")
+= _crusher : "crusher"
+[
+    angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
+]
+
+@PointClass base() size(-8 -8 -8, 8 8 8)
+model("build/objtypes/spawnpoint-big.gltf")
+= _spinner : "spinner"
+[
+    angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
+]
+
+@PointClass base() size(-8 -8 -8, 8 8 8)
+model("build/objtypes/spawnpoint-big.gltf")
+= _autodoor : "autodoor"
+[
+    angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
+]
+
+@PointClass base() size(-8 -8 -8, 8 8 8)
+model("build/objtypes/spawnpoint-big.gltf")
+= _dropper : "dropper"
+[
+    angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
+]
+
+
+@PointClass base() size(-8 -8 -8, 8 8 8)
+model("build/objtypes/spawnpoint-big.gltf")
+= _teleport_exit : "teleport exit"
 [
 ]
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/gravityhole-big.gltf")
-= gravityhole : "gravityhole"
+= _gravityhole : "gravityhole"
 [
     angles(string) : "Angles (pitch yaw roll)" : "0 0 0"
 ]
@@ -197,7 +197,7 @@ model("build/objtypes/spawnpoint-big.gltf")
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/laser-big.gltf")
-= laser : "laser"
+= _laser : "laser"
 [
     angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
 ]
@@ -215,21 +215,13 @@ model("build/objtypes/powerup-big.gltf")
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/spawnpoint-big.gltf")
-= shard : "shard"
+= _shard : "shard"
 [
 ]
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/powerup-big.gltf")
-= activateable : "Activeable"
-[
-    angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
-
-]
-
-@PointClass base() size(-8 -8 -8, 8 8 8)
-model("build/objtypes/powerup-big.gltf")
-= simple_activate : "simple_activate"
+= _activateable : "Activeable"
 [
     angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
 
@@ -237,43 +229,51 @@ model("build/objtypes/powerup-big.gltf")
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/powerup-big.gltf")
-= powerup_jump : "Jump Powerup"
+= _simple_activate : "simple_activate"
+[
+    angles(string) : "Pitch Yaw Roll" : "0 0 0" // full 3D rotation
+
+]
+
+@PointClass base() size(-8 -8 -8, 8 8 8)
+model("build/objtypes/powerup-big.gltf")
+= _powerup_jump : "Jump Powerup"
 [
 ]
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/powerup-big.gltf")
-= powerup_teleport : "Teleport Powerup"
+= _powerup_teleport : "Teleport Powerup"
 [
 ]
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/powerup-big.gltf")
-= powerup_jump : "Jump Powerup"
+= _powerup_jump : "Jump Powerup"
 [
 ]
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/powerup-big.gltf")
-= powerup_lowgravity : "Low Gravity Powerup"
+= _powerup_lowgravity : "Low Gravity Powerup"
 [
 ]
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/powerup-big.gltf")
-= powerup_dash : "Dash Powerup"
+= _powerup_dash : "Dash Powerup"
 [
 ]
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/powerup-big.gltf")
-= powerup_invincibility : "Invincisbility"
+= _powerup_invincibility : "Invincisbility"
 [
 ]
 
 
 @PointClass base() size(-8 -8 -8, 8 8 8)
 model("build/objtypes/spawnpoint-big.gltf")
-= gem : "Gem"
+= _gem : "Gem"
 [
 ]
