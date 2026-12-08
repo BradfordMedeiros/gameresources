@@ -19,7 +19,25 @@ os.makedirs(output_folder, exist_ok=True)
 print("output format is: " + output_format)
 print("is big: " + str(is_big))
 
+# Avoid packed texture filename collisions.
+def uniquify_image_names():
+  model_name = os.path.splitext(os.path.basename(output_file))[0]
+  for image in bpy.data.images:
+    if not image.packed_file:
+      continue
+
+    image_stem, image_extension = os.path.splitext(image.name)
+    if image_extension.lower() not in {'.png', '.jpg', '.jpeg', '.webp', '.ktx2'}:
+      image_stem, image_extension = image.name, ''
+    export_stem = f"{image_stem}-{model_name}"
+    filepath_extension = os.path.splitext(image.filepath)[1] or image_extension
+    print(f"Renaming packed image {image.name} to {export_stem + image_extension}")
+    image.name = export_stem + image_extension
+    # Avoid reloading or repacking the image.
+    image.filepath_raw = os.path.join(os.path.dirname(image.filepath), export_stem + filepath_extension)
+
 def build_gltf():
+  uniquify_image_names()
   bpy.ops.export_scene.gltf(
     filepath=output_file, 
     export_format='GLTF_SEPARATE',
