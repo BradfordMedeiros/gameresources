@@ -19,7 +19,7 @@ normaltex_jpg: $(patsubst ./%.jpg, ./build/%.normal.jpg, ${tex_jpg})
 fixmodels: $(patsubst ./%.blend, %.blend.update, ${SOURCES})
 validate: $(patsubst ./%.blend, %.blend.validate, ${SOURCES})
 
-./build/%.gltf: %.blend
+./build/%.gltf: %.blend scripts/export-model.py
 	@echo "Build $@ from $<"
 	@blender $< --background --python ./scripts/export-model.py -- $@ gltf
 	@if [ -n "$(findstring objtypes,$(dir $<))" ]; then \
